@@ -1,0 +1,15 @@
+.vs/*
+bin/*
+obj/*
+*/obj/
+*/bin/
+*/.vs/
+*/*.user
+Properties/launchSettings.json
+.DS_Store
+backend/.vs/*
+/backend/DHPhoneStore/bin/*
+/backend/DHPhoneStore/obj/*
+backend/*/bin/
+backend/*/obj/
+backend/.vs/
